@@ -60,3 +60,18 @@
   .mini-mark{min-width:65px;height:65px;font-size:39px}
 }
 @media(prefers-reduced-motion:reduce){.page-tab{transition:none}}
+
+/* Unified healthcare portfolio palette */
+body.case-page{color-scheme:light dark;--page:#e9edf7;--surface:#ffffffd9;--surface-soft:#f0f3fb;--text:#17243b;--text-muted:#4e6078;--line:#8397b34d;--accent:#245cc9;--accent-strong:#245cc9;--navy:#17243b;--teal:#245cc9;--border:var(--line);--case-on:#fff;--case-glow:#a9bde8;--shadow:0 24px 70px #253d6b16;background:var(--page);color:var(--text);font-family:system-ui,sans-serif}
+@media(prefers-color-scheme:dark){body.case-page{--page:#101827;--surface:#1b293de8;--surface-soft:#22324a;--text:#edf3ff;--text-muted:#b0bfd5;--line:#a7b9d43b;--accent:#8eb5ff;--accent-strong:#8eb5ff;--navy:#edf3ff;--teal:#8eb5ff;--case-on:#10203b;--case-glow:#253f72;--shadow:0 24px 70px #0004}}
+.case-page .header{background:var(--surface);backdrop-filter:blur(16px);border-color:var(--line)}
+.case-page .case-intro{background:transparent;padding:48px 0}
+.case-page .case-intro>.container{background:radial-gradient(ellipse at top left,var(--case-glow),transparent 70%),var(--surface);border:1px solid var(--line);border-radius:32px;padding:clamp(22px,5vw,58px);box-shadow:var(--shadow)}
+.case-page .case-intro h1{font-family:system-ui,sans-serif;letter-spacing:-.055em}
+.case-page .button-primary,.case-page .page-tab.is-active{background:var(--accent);color:var(--case-on)!important;border-color:var(--accent)}
+.case-page .button{border-radius:999px}
+.case-page .mini-mark{background:linear-gradient(145deg,#245cc9,#263f72);color:#fff}
+.case-page .insight,.case-page .mini-concept,.case-page .pdf-preview{border-radius:22px}
+.case-page .footer{background:var(--surface);color:var(--text);border-top:1px solid var(--line)}
+.case-page .footer p,.case-page .footer-content>a:last-child{color:var(--text-muted)}
+@media(max-width:480px){.case-page .nav-container{flex-wrap:wrap;gap:8px;padding:12px 0}.case-page .case-intro{padding:24px 0}.case-page .case-intro h1{font-size:clamp(28px,8vw,40px);overflow-wrap:anywhere}}
