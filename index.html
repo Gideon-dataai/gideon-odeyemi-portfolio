@@ -1,154 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
-  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#101b2b">
-
-  <meta name="description" content="Gideon Odeyemi — Healthcare Data Analyst. Exploring healthcare and business data to support better decisions.">
-
-  <title>Gideon Odeyemi | Healthcare Data Analyst</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/portfolio-upgrade.css">
-</head>
-
-<body>
-
-<header class="header">
-  <div class="container nav-container">
-    <a href="#" class="logo">Gideon Odeyemi<span>.</span></a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-      ☰
-    </button>
-
-    <nav class="navigation" id="navigation">
-      <a href="#about">About</a>
-      <a href="#clinical">Clinical Analytics</a>
-      <a href="#business">Business Analytics</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact" class="nav-contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-<section class="hero">
-  <div class="container hero-grid">
-
-    <div class="hero-content">
-      <p class="eyebrow">HEALTHCARE DATA ANALYST</p>
-
-      <h1>
-        Turning data into
-        <span>better decisions.</span>
-      </h1>
-
-      <p class="hero-description">
-        I'm Gideon Odeyemi, a Healthcare Data Analyst
-        focused on transforming healthcare and business data
-        into meaningful insights.
-      </p>
-
-      <div class="hero-buttons">
-        <a href="#projects" class="button button-primary">Explore Projects</a>
-        <a href="#contact" class="button button-outline">Get in Touch</a>
-      </div>
-
-      <div class="hero-tags">
-        <span>SQL</span>
-        <span>Python</span>
-        <span>Power BI</span>
-        <span>Excel</span>
-      </div>
-    </div>
-
-    <div class="hero-visual">
-      <div class="visual-label">ANALYTICS SNAPSHOT</div>
-
-      <div class="dashboard-card">
-        <div class="dashboard-top">
-          <span>Healthcare Analytics</span>
-          <span class="status-dot"></span>
-        </div>
-
-        <div class="dashboard-number">DATA → INSIGHT</div>
-        <p>Evidence-driven analysis</p>
-
-        <div class="chart">
-          <div style="height:35%"></div>
-          <div style="height:55%"></div>
-          <div style="height:43%"></div>
-          <div style="height:75%"></div>
-          <div style="height:60%"></div>
-          <div style="height:90%"></div>
-          <div style="height:70%"></div>
-        </div>
-
-        <div class="chart-caption">
-          <span>Explore</span>
-          <span>Analyse</span>
-          <span>Improve</span>
-        </div>
-      </div>
-
-      <p class="visual-note">
-        Illustrative design — not actual client results.
-      </p>
-    </div>
-
-  </div>
-</section>
-
-<section class="intro-section">
-  <div class="container intro-grid">
-    <p class="section-label">MY FOCUS</p>
-
-    <h2>
-      Connecting clinical understanding
-      with analytical thinking.
-    </h2>
-
-    <p>
-      My approach combines a healthcare background,
-      analytical problem-solving and practical technology
-      to investigate problems, uncover patterns and
-      communicate findings clearly.
-    </p>
-  </div>
-</section>
-
-<section class="projects-section" id="projects">
-  <div class="container">
-
-    <div class="section-heading">
-      <div>
-        <p class="section-label">SELECTED WORK</p>
-        <h2>Featured Projects</h2>
-      </div>
-
-      <p>
-        A growing collection of healthcare,
-        operational and business analytics projects.
-      </p>
-    </div>
-
-    <div class="project-filters" role="group" aria-label="Filter projects by specialisation">
-<button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">All Projects</button>
-<button type="button" class="filter-button" data-filter="clinical" aria-pressed="false">Clinical Analytics</button>
-<button type="button" class="filter-button" data-filter="operations" aria-pressed="false">Operations Analytics</button>
-</div>
-<p class="filter-feedback visually-hidden" id="filterFeedback" role="status" aria-live="polite"></p>
-<div class="project-grid" id="projectGrid">
-<a class="project-card clinical-card" data-category="clinical" href="projects/emergency-department-throughput/dashboard.html" aria-label="Explore Emergency Department Throughput">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="Gideon Odeyemi — Healthcare Data Analyst. Clinical data, health informatics and healthcare performance."><title>Gideon Odeyemi | Healthcare Data Analyst</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/portfolio-upgrade.css"><style>
+:root{color-scheme:light dark;--bg:#e9edf7;--ink:#17243b;--muted:#4e6078;--panel:#ffffffd9;--line:#8397b33b;--accent:#245cc9;--on:#fff;--glow:#a9bde8;--shadow:0 24px 70px #253d6b16}
+@media(prefers-color-scheme:dark){:root{--bg:#101827;--ink:#edf3ff;--muted:#b0bfd5;--panel:#1b293de8;--line:#a7b9d42b;--accent:#8eb5ff;--on:#10203b;--glow:#253f72;--shadow:0 24px 70px #0004}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;line-height:1.6}a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.shell{width:min(1120px,92%);margin:auto}.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px 0;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:-.04em;text-decoration:none;font-size:1.25rem}.topbar nav{display:flex;gap:20px;flex-wrap:wrap}.topbar nav a{text-decoration:none;font-size:.9rem}.pill{display:inline-block;padding:12px 22px;border-radius:99px;background:var(--accent);color:var(--on);text-decoration:none;font-weight:700}.mast{text-align:center;padding:64px 0 28px}.kicker{font-size:.75rem;font-weight:800;letter-spacing:.15em;color:var(--accent);text-transform:uppercase}.mast h1{font-size:clamp(2.8rem,8vw,6.5rem);line-height:1.03;letter-spacing:-.075em;margin:18px auto;max-width:950px;color:var(--ink)}.mast p,.section-copy{color:var(--muted);max-width:650px;margin:18px auto 28px}.glass{border:1px solid var(--line);border-radius:32px;background:radial-gradient(ellipse at 0 0,var(--glow),transparent 65%),var(--panel);box-shadow:var(--shadow);padding:clamp(24px,5vw,58px);display:grid;grid-template-columns:1.25fr 1fr;gap:30px;align-items:center}.glass h2{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.06em;line-height:1.1;margin:12px 0;color:var(--ink)}.glass p{color:var(--muted)}.mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mini{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px}.mini b{display:block;font-size:1.65rem;color:var(--accent)}.mini small{color:var(--muted)}.section{padding:70px 0 0}.section h2{font-size:clamp(1.8rem,4vw,3rem);letter-spacing:-.05em;margin:8px 0;color:var(--ink)}.section-copy{margin:8px 0 26px}.work-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}.work-grid .project-card{grid-column:span 2;background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;color:var(--ink);text-decoration:none;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;transition:transform .2s}.work-grid .project-card:nth-child(-n+2){grid-column:span 3}.work-grid .project-card:hover{transform:translateY(-4px)}.work-grid .project-card-body{padding:22px;flex:1}.work-grid .project-card h3{color:var(--ink);font-size:1.25rem;line-height:1.3}.work-grid .project-card p,.work-grid .project-tools{color:var(--muted)}.work-grid .project-category{color:var(--accent)}.planned-art{min-height:155px;background:linear-gradient(135deg,var(--glow),var(--panel));padding:28px;display:grid;align-content:center;gap:12px}.planned-art span{font-size:1.5rem;font-weight:750}.skills-row{display:flex;flex-wrap:wrap;gap:10px}.skills-row span{border:1px solid var(--line);background:var(--panel);padding:10px 18px;border-radius:99px}.about-grid-new{display:grid;grid-template-columns:1fr 1fr;gap:24px}.about-grid-new article{padding:28px;background:var(--panel);border:1px solid var(--line);border-radius:24px}.end{margin:70px 0 24px;padding:36px;border-radius:28px;background:var(--panel);border:1px solid var(--line);text-align:center}.end a{margin:5px}.bottom{padding:20px 0;color:var(--muted);font-size:.85rem}@media(max-width:760px){.glass,.about-grid-new{grid-template-columns:1fr}.work-grid{grid-template-columns:1fr 1fr}.work-grid .project-card,.work-grid .project-card:nth-child(-n+2){grid-column:span 1}.mast{padding-top:36px}}@media(max-width:520px){.work-grid{grid-template-columns:1fr}.topbar nav{gap:12px}.mini{padding:14px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style></head><body><div class="shell"><header class="topbar"><a class="brand" href="#">Gideon Odeyemi.</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header><main><section class="mast"><div class="kicker">Gideon Odeyemi · Healthcare Data Analyst</div><h1>Better healthcare.<br>Through better data.</h1><p>Connecting clinical understanding with analytics to explore patient care, healthcare performance and health information systems.</p><a class="pill" href="#projects">Explore my work ↗</a></section><section class="glass" aria-label="Portfolio overview"><div><div class="kicker">Clinical perspective · Analytical mindset</div><h2>Healthcare intelligence, with purpose.</h2><p>From patient flow to interoperable health data, my projects turn complex datasets into clear, practical insights.</p></div><div class="mini-grid"><div class="mini"><b>4,000</b><small>Synthetic ED visits analysed</small></div><div class="mini"><b>1,000</b><small>Synthetic FHIR patients</small></div><div class="mini"><b>05</b><small>Healthcare project areas</small></div><div class="mini"><b>FHIR</b><small>Health data interoperability</small></div></div></section><section class="section" id="projects"><div class="kicker">Selected work</div><h2>Healthcare analytics projects</h2><p class="section-copy">Five areas of healthcare, from clinical operations to population health.</p><div class="work-grid"><a class="project-card clinical-card" data-category="clinical" href="projects/emergency-department-throughput/dashboard.html" aria-label="Explore Emergency Department Throughput">
 <div class="project-art art-ed" aria-hidden="true">
   <div class="art-label"><span class="art-dot"></span> CEDARBRIDGE / ED OVERVIEW <span>● ● ●</span></div>
   <div class="art-kpis"><span><b>4,000</b><small>Visits</small></span><span><b>50m</b><small>Median wait</small></span><span><b>5.5%</b><small>LWBS</small></span></div>
@@ -156,7 +11,7 @@
   <div class="art-caption">PATIENT VOLUME · JAN–OCT 2026</div>
 </div>
 <div class="project-card-body">
-<span class="project-category">CLINICAL ANALYTICS</span>
+<span class="project-category">HEALTHCARE OPERATIONS</span>
 <h3>Emergency Department Throughput</h3>
 <p>Investigating patient flow, waiting times, walk-outs and admission boarding.</p>
 <div class="project-card-footer"><span class="project-tools">PYTHON · EXCEL · POWER BI</span><span class="card-arrow" aria-hidden="true">↗</span></div>
@@ -165,7 +20,7 @@
 <a class="project-card clinical-card" data-category="clinical" href="projects/fhir-api-data-pipeline/index.html" aria-label="Explore FHIR Healthcare Data Integration & Encounter Analytics">
 <div class="project-art art-fhir" aria-hidden="true"><div class="art-label">HEALTH DATA / INTEROPERABILITY</div><div class="art-pipeline"><span>FHIR<br><small>API</small></span><i>→</i><span>PYTHON<br><small>ETL</small></span><i>→</i><span>SQL<br><small>DATA</small></span></div><div class="art-code">&lt;Patient /&gt; &nbsp; &lt;Observation /&gt;</div></div>
 <div class="project-card-body">
-<span class="project-category">CLINICAL ANALYTICS</span>
+<span class="project-category">HEALTH INFORMATICS</span>
 <h3>FHIR Healthcare Data Integration & Encounter Analytics</h3>
 <p>Exploring healthcare encounters through FHIR APIs, Python and SQL.</p>
 <div class="project-card-footer"><span class="project-tools">SQL · PYTHON · FHIR</span><span class="card-arrow" aria-hidden="true">↗</span></div>
@@ -174,7 +29,7 @@
 <a class="project-card clinical-card" data-category="clinical" href="projects/hedis-quality-risk-stratification/index.html" aria-label="Explore HEDIS Quality & Risk Stratification">
 <div class="project-art art-hedis" aria-hidden="true"><div class="art-label">QUALITY / RISK ANALYSIS</div><div class="art-risk"><div class="risk-ring"></div><div class="risk-lines"><i></i><i></i><i></i><i></i></div></div><div class="art-caption">MEASUREMENT • STRATIFICATION • INSIGHTS</div></div>
 <div class="project-card-body">
-<span class="project-category">CLINICAL ANALYTICS</span>
+<span class="project-category">QUALITY & RISK</span>
 <h3>HEDIS Quality & Risk Stratification</h3>
 <p>Exploring quality measures and patterns in risk across patient populations.</p>
 <div class="project-card-footer"><span class="project-tools">PYTHON · POWER BI</span><span class="card-arrow" aria-hidden="true">↗</span></div>
@@ -183,185 +38,9 @@
 <a class="project-card clinical-card" data-category="clinical" href="projects/medical-billing-revenue-cycle/index.html" aria-label="Explore Medical Billing & Revenue Cycle">
 <div class="project-art art-billing" aria-hidden="true"><div class="art-label">REVENUE CYCLE / OPERATIONS</div><div class="art-invoice"><span class="art-invoice-head">CLAIMS WORKFLOW <i>↗</i></span><div><b>Submission</b><i style="width:83%"></i></div><div><b>Processing</b><i style="width:64%"></i></div><div><b>Resolution</b><i style="width:94%"></i></div></div></div>
 <div class="project-card-body">
-<span class="project-category">CLINICAL ANALYTICS</span>
+<span class="project-category">HEALTHCARE FINANCE</span>
 <h3>Medical Billing & Revenue Cycle</h3>
 <p>Understanding claims, billing performance and revenue cycle processes.</p>
 <div class="project-card-footer"><span class="project-tools">EXCEL · SQL</span><span class="card-arrow" aria-hidden="true">↗</span></div>
 </div>
-</a>
-<a class="project-card operations-card" data-category="operations" href="projects/saas-churn-ltv-analysis/index.html" aria-label="Explore B2B SaaS Churn & LTV Analysis">
-<div class="project-art art-saas" aria-hidden="true"><div class="art-label">SAAS / CUSTOMER ANALYTICS</div><div class="art-saas-chart"><svg viewBox="0 0 330 128" preserveAspectRatio="none" focusable="false" aria-hidden="true"><path class="chart-grid" d="M0 28 H330 M0 65 H330 M0 103 H330"/><path class="chart-secondary" d="M0 104 C45 106 60 86 106 96 S178 73 216 82 S275 70 330 72"/><path class="chart-primary" d="M0 94 C36 91 42 76 75 78 S133 57 162 63 S218 33 253 39 S291 19 330 21"/></svg></div><div class="art-caption">RETENTION • CHURN • LIFETIME VALUE</div></div>
-<div class="project-card-body">
-<span class="project-category">OPERATIONS ANALYTICS</span>
-<h3>B2B SaaS Churn & LTV Analysis</h3>
-<p>Examining customer retention, churn signals and customer lifetime value.</p>
-<div class="project-card-footer"><span class="project-tools">SQL · PYTHON</span><span class="card-arrow" aria-hidden="true">↗</span></div>
-</div>
-</a>
-<a class="project-card operations-card" data-category="operations" href="projects/inventory-supply-chain/index.html" aria-label="Explore Dynamic Inventory & Supply Chain">
-<div class="project-art art-inventory" aria-hidden="true"><div class="art-label">SUPPLY CHAIN / INVENTORY</div><div class="art-stock"><div><i></i><i></i><i></i></div><div><i></i><i></i></div><div><i></i><i></i><i></i><i></i></div><div><i></i><i></i><i></i></div></div><div class="art-caption">STOCK MOVEMENT • AVAILABILITY • FLOW</div></div>
-<div class="project-card-body">
-<span class="project-category">OPERATIONS ANALYTICS</span>
-<h3>Dynamic Inventory & Supply Chain</h3>
-<p>Analysing stock movement, availability and operational supply decisions.</p>
-<div class="project-card-footer"><span class="project-tools">SQL · POWER BI</span><span class="card-arrow" aria-hidden="true">↗</span></div>
-</div>
-</a>
-</div>
-  </div>
-</section>
-
-<section class="focus-section" id="clinical">
-  <div class="container focus-grid">
-    <div>
-      <p class="section-label">PRIMARY FOCUS</p>
-      <h2>Clinical & Healthcare Analytics</h2>
-    </div>
-
-    <p>
-      Applying data analysis to healthcare quality,
-      patient flow, health information systems,
-      billing and operational performance.
-    </p>
-  </div>
-</section>
-
-<section class="focus-section business-focus" id="business">
-  <div class="container focus-grid">
-    <div>
-      <p class="section-label">ADDITIONAL FOCUS</p>
-      <h2>Business & Operations Analytics</h2>
-    </div>
-
-    <p>
-      Applying analytical methods to customer behaviour,
-      business performance, inventory and operational
-      decision-making.
-    </p>
-  </div>
-</section>
-
-<section class="skills-section" id="skills">
-  <div class="container">
-    <p class="section-label">TECHNICAL CAPABILITIES</p>
-    <h2>Tools for turning data into insight.</h2>
-
-    <div class="skills-grid">
-      <div class="skill-item">
-        <h3>SQL</h3>
-        <p>Data querying and transformation</p>
-      </div>
-
-      <div class="skill-item">
-        <h3>Python</h3>
-        <p>Analysis and automation</p>
-      </div>
-
-      <div class="skill-item">
-        <h3>Power BI</h3>
-        <p>Dashboards and reporting</p>
-      </div>
-
-      <div class="skill-item">
-        <h3>Excel</h3>
-        <p>Data preparation and analysis</p>
-      </div>
-    </div>
-
-    <p class="skills-note">
-      Skills and project evidence will be expanded as
-      each project is completed.
-    </p>
-  </div>
-</section>
-
-<section class="approach-section">
-  <div class="container">
-    <p class="section-label">MY ANALYTICAL APPROACH</p>
-    <h2>Good analysis goes beyond charts.</h2>
-
-    <div class="approach-grid">
-      <div>
-        <span>01</span>
-        <h3>Understand</h3>
-        <p>Define the problem and identify the right questions.</p>
-      </div>
-
-      <div>
-        <span>02</span>
-        <h3>Investigate</h3>
-        <p>Prepare, explore and analyse relevant data.</p>
-      </div>
-
-      <div>
-        <span>03</span>
-        <h3>Communicate</h3>
-        <p>Present findings clearly and responsibly.</p>
-      </div>
-
-      <div>
-        <span>04</span>
-        <h3>Improve</h3>
-        <p>Translate insights into practical recommendations.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="about-section" id="about">
-  <div class="container about-grid">
-    <div>
-      <p class="section-label">ABOUT ME</p>
-      <h2>Healthcare perspective. Analytical mindset.</h2>
-    </div>
-
-    <div>
-      <p>
-        I'm Gideon Odeyemi, building a career at the
-        intersection of healthcare, data and operations.
-      </p>
-
-      <p>
-        I believe useful analytics should do more than
-        describe what happened. It should help people
-        understand why it happened and what can be done next.
-      </p>
-
-      <p>
-        This portfolio documents my practical learning,
-        projects and analytical development.
-      </p>
-    </div>
-  </div>
-</section>
-
-<section class="contact-section" id="contact">
-  <div class="container contact-content">
-    <p class="section-label">LET'S CONNECT</p>
-    <h2>Have a project or opportunity?</h2>
-
-    <p>
-      I'm open to conversations about healthcare analytics,
-      operations analysis and data-related opportunities.
-    </p>
-
-    <a href="mailto:odeyemigideont@outlook.com" class="button button-light">
-      Send an Email
-    </a>
-
-  </div>
-</section>
-
-</main>
-
-<footer class="footer">
-  <div class="container footer-content">
-    <a href="#" class="logo">Gideon Odeyemi<span>.</span></a>
-    <p>© <span id="year"></span> Gideon Odeyemi. Built with purpose.</p>
-    <a href="#">Back to top ↑</a>
-  </div>
-</footer>
-
-<script src="js/main.js"></script>
-</body>
-</html>
+</a><article class="project-card"><div class="planned-art"><small>POPULATION HEALTH / EPIDEMIOLOGY</small><span>Population health</span></div><div class="project-card-body"><span class="project-category">POPULATION HEALTH · PLANNED</span><h3>Population Health &amp; Chronic Disease Analytics</h3><p>Exploring disease prevalence, chronic conditions and health disparities across populations.</p><div class="project-tools">PYTHON · SQL · POWER BI</div></div></article></div></section><section class="section" id="about"><div class="kicker">About me</div><h2>Healthcare background. Data-driven approach.</h2><div class="about-grid-new"><article><h3>My perspective</h3><p>I bring a clinical background to healthcare analytics, combining domain knowledge with practical data skills to investigate meaningful questions.</p></article><article><h3>My approach</h3><p>Define the problem, prepare and validate the data, investigate patterns, communicate findings and recommend practical improvements.</p></article></div></section><section class="section" id="skills"><div class="kicker">Technical capabilities</div><h2>Tools &amp; technologies</h2><div class="skills-row"><span>SQL / MySQL</span><span>Python</span><span>Power BI</span><span>Excel</span><span>Power Query</span><span>FHIR</span><span>GitHub</span></div></section><section class="end" id="contact"><div class="kicker">Let's connect</div><h2>Have a project or opportunity?</h2><p>Open to healthcare analytics, health informatics and data-related opportunities.</p><a class="pill" href="mailto:odeyemigideont@outlook.com">Email me</a><a class="pill" href="https://github.com/Gideon-dataai">GitHub</a></section></main><footer class="bottom">© Gideon Odeyemi · Healthcare Data Analyst</footer></div></body></html>
